@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Mouse Events Example</title>
+
+    <style>
+        #red {
+            background-color: red;
+            color: white;
+            width: 250px;
+            height: 100px;
+            line-height: 100px;
+            text-align: center;
+            font-size: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <button>Click Here!</button>
+
+    <p>This is original paragraph.</p>
+
+    <div id="red">
+        This is red box
+    </div>
+
+    <script>
+        // Select the div element
+        var div = document.querySelector("#red");
+
+        // Change color when mouse enters
+        div.onmouseover = function () {
+            div.style.backgroundColor = "green";
+        };
+
+        // Change color back when mouse leaves
+        div.onmouseout = function () {
+            div.style.backgroundColor = "red";
+        };
+    </script>
+
+</body>
+</html>
